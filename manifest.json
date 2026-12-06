@@ -1,0 +1,28 @@
+{
+  "slug": "marginpulse-live-fee-margin-panel",
+  "name": "MarginPulse Live Fee & Margin Panel",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Marketplace Finance Optimizer",
+  "pitch_summary": "Provides real‑time fee, shipping and discount calculations on every product page, boosting net margin by up to 15% and cutting weekly finance admin time by 3+ hours through automated API‑driven reconciliation.",
+  "price_display": "$129/mo",
+  "actions": [
+    "fetch_platform_fees",
+    "compute_net_margin",
+    "generate_margin_report"
+  ],
+  "sample_payload": {
+    "platform": "Shopee",
+    "sku_price": 149.99,
+    "shipping_cost": 12.5,
+    "discount_rate": 0.08,
+    "is_premium_seller": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "sidePanel",
+    "storage",
+    "identity",
+    "scripting"
+  ],
+  "payment_url": "https://buy.stripe.com/dRmcN78g96y62pS6g39N02m"
+}
